@@ -106,6 +106,13 @@ a:hover {
   font-size: 0.9rem;
 }
 
+.header-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
 .nav-links {
   display: flex;
   flex-wrap: wrap;
@@ -126,6 +133,45 @@ a:hover {
   background-color: var(--primary-soft);
   color: var(--text);
   text-decoration: none;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  gap: 2px;
+}
+
+.lang-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.lang-btn:hover {
+  color: var(--text);
+}
+
+.lang-btn[aria-pressed="true"] {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+html[data-lang="en"] [data-lang="tr"],
+html[data-lang="tr"] [data-lang="en"] {
+  display: none !important;
 }
 
 .container {

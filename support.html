@@ -1,11 +1,17 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html
+  lang="en"
+  data-lang="en"
+  data-title-en="Support &amp; Contact — ArtLens AR"
+  data-title-tr="Destek &amp; İletişim — ArtLens AR"
+>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Destek &amp; İletişim — ArtLens AR</title>
-  <meta name="description" content="ArtLens AR teknik destek, abonelik geri yükleme, promosyon kodu kullanımı ve iletişim bilgileri.">
+  <title>Support &amp; Contact — ArtLens AR</title>
+  <meta name="description" content="ArtLens AR technical support, restoring subscriptions, promo code redemption, and contact information.">
   <link rel="stylesheet" href="./styles.css">
+  <script src="./lang.js"></script>
 </head>
 <body>
   <header class="site-header">
@@ -14,74 +20,157 @@
         <span class="brand-mark" aria-hidden="true">A</span>
         <span>ArtLens AR</span>
       </a>
-      <nav class="nav-links" aria-label="Ana gezinme">
-        <a href="./index.html">Genel Bakış</a>
-        <a href="./privacy.html">Gizlilik &amp; KVKK</a>
-        <a href="./terms.html">Kullanım &amp; Abonelik</a>
-        <a href="./support.html" aria-current="page">Destek</a>
-      </nav>
+      <div class="header-right">
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="./index.html">
+            <span data-lang="en">Overview</span>
+            <span data-lang="tr">Genel Bakış</span>
+          </a>
+          <a href="./privacy.html">
+            <span data-lang="en">Privacy &amp; KVKK</span>
+            <span data-lang="tr">Gizlilik &amp; KVKK</span>
+          </a>
+          <a href="./terms.html">
+            <span data-lang="en">Terms &amp; Billing</span>
+            <span data-lang="tr">Kullanım &amp; Abonelik</span>
+          </a>
+          <a href="./support.html" aria-current="page">
+            <span data-lang="en">Support</span>
+            <span data-lang="tr">Destek</span>
+          </a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="tr" aria-pressed="false">TR</button>
+        </div>
+      </div>
     </div>
   </header>
 
   <main class="container">
-    <section class="hero">
-      <span class="badge secondary">Destek &amp; İletişim</span>
-      <h1>Size Nasıl Yardımcı Olabiliriz?</h1>
-      <p>
-        Uygulama, abonelik, yazdırma veya teknik konularla ilgili tüm sorularınız için bize
-        doğrudan e-posta gönderebilirsiniz. Mesajlarınıza en kısa sürede yanıt veriyoruz.
-      </p>
-      <a class="cta-btn" href="mailto:madebycodelab@gmail.com?subject=ArtLens%20AR%20Destek">
-        madebycodelab@gmail.com
-      </a>
-    </section>
-
-    <h2 class="divider-title">Sık Sorulan Sorular</h2>
-    <div class="section-stack">
-      <article class="section-card">
-        <h2>Yeni telefona geçtim, ArtLens Pro aboneliğimi nasıl geri yüklerim?</h2>
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <section class="hero">
+        <span class="badge secondary">Support &amp; Contact</span>
+        <h1>How Can We Help?</h1>
         <p>
-          Aynı Apple Kimliği veya Google hesabıyla giriş yaptıktan sonra uygulamada
-          <strong>ArtLens Pro'ya Geç</strong> ekranını açıp en alttaki
-          <strong>"Satın Alımları Geri Yükle"</strong> butonuna dokunmanız yeterlidir.
+          Have questions about the app, subscriptions, A4 printing, or technical issues?
+          Send us an email directly and we'll get back to you as soon as possible.
         </p>
-      </article>
+        <a class="cta-btn" href="mailto:madebycodelab@gmail.com?subject=ArtLens%20AR%20Support">
+          madebycodelab@gmail.com
+        </a>
+      </section>
 
-      <article class="section-card">
-        <h2>Aboneliğimi nasıl iptal ederim?</h2>
-        <p>
-          Abonelikler doğrudan Apple App Store veya Google Play hesabınız üzerinden yönetilir.
-          İptal ettiğinizde mevcut döneminizin son gününe kadar tüm Pro özellikleri kullanmaya
-          devam edersiniz ve dönem sonunda ücret çekilmez.
-        </p>
-      </article>
+      <h2 class="divider-title">Frequently Asked Questions</h2>
+      <div class="section-stack">
+        <article class="section-card">
+          <h2>I switched to a new phone. How do I restore my ArtLens Pro subscription?</h2>
+          <p>
+            Sign in with the same Apple ID or Google account, open the
+            <strong>Upgrade to ArtLens Pro</strong> screen in the app, and tap
+            <strong>"Restore Purchases"</strong> at the bottom.
+          </p>
+        </article>
 
-      <article class="section-card">
-        <h2>Kamera veya galeri izni vermedim, sonradan nasıl açabilirim?</h2>
-        <p>
-          Telefonunuzun <strong>Ayarlar &gt; ArtLens AR</strong> menüsünden Kamera ve Fotoğraflar
-          izinlerini dilediğiniz zaman açıp kapatabilirsiniz.
-        </p>
-      </article>
+        <article class="section-card">
+          <h2>How do I cancel my subscription?</h2>
+          <p>
+            Subscriptions are managed directly through your Apple App Store or Google Play
+            account. After canceling, you will keep full Pro access until the end of your
+            current billing period, and you will not be charged again.
+          </p>
+        </article>
 
-      <article class="section-card">
-        <h2>Fotoğraflarım ve çizimlerim herhangi bir sunucuya yükleniyor mu?</h2>
+        <article class="section-card">
+          <h2>I denied Camera or Photo Library access. How can I enable it later?</h2>
+          <p>
+            Open your device's <strong>Settings &gt; ArtLens AR</strong> menu to enable or
+            disable Camera and Photos permissions at any time.
+          </p>
+        </article>
+
+        <article class="section-card">
+          <h2>Are my photos and drawings uploaded to any server?</h2>
+          <p>
+            No. ArtLens AR works completely on-device. Your photos, camera feed, and My
+            Drawings journal stay exclusively on your phone.
+          </p>
+        </article>
+      </div>
+    </div>
+
+    <!-- TURKISH -->
+    <div data-lang="tr">
+      <section class="hero">
+        <span class="badge secondary">Destek &amp; İletişim</span>
+        <h1>Size Nasıl Yardımcı Olabiliriz?</h1>
         <p>
-          Hayır. ArtLens AR tamamen cihaz içi çalışır; fotoğraflarınız, kamera görüntünüz ve
-          Çizimlerim günlüğünüz yalnızca kendi telefonunuzda saklanır.
+          Uygulama, abonelik, yazdırma veya teknik konularla ilgili tüm sorularınız için bize
+          doğrudan e-posta gönderebilirsiniz. Mesajlarınıza en kısa sürede yanıt veriyoruz.
         </p>
-      </article>
+        <a class="cta-btn" href="mailto:madebycodelab@gmail.com?subject=ArtLens%20AR%20Destek">
+          madebycodelab@gmail.com
+        </a>
+      </section>
+
+      <h2 class="divider-title">Sık Sorulan Sorular</h2>
+      <div class="section-stack">
+        <article class="section-card">
+          <h2>Yeni telefona geçtim, ArtLens Pro aboneliğimi nasıl geri yüklerim?</h2>
+          <p>
+            Aynı Apple Kimliği veya Google hesabıyla giriş yaptıktan sonra uygulamada
+            <strong>ArtLens Pro</strong> ekranını açıp en alttaki
+            <strong>"Restore Purchases / Satın Alımları Geri Yükle"</strong> butonuna dokunmanız yeterlidir.
+          </p>
+        </article>
+
+        <article class="section-card">
+          <h2>Aboneliğimi nasıl iptal ederim?</h2>
+          <p>
+            Abonelikler doğrudan Apple App Store veya Google Play hesabınız üzerinden yönetilir.
+            İptal ettiğinizde mevcut döneminizin son gününe kadar tüm Pro özellikleri kullanmaya
+            devam edersiniz ve dönem sonunda ücret çekilmez.
+          </p>
+        </article>
+
+        <article class="section-card">
+          <h2>Kamera veya galeri izni vermedim, sonradan nasıl açabilirim?</h2>
+          <p>
+            Telefonunuzun <strong>Ayarlar &gt; ArtLens AR</strong> menüsünden Kamera ve Fotoğraflar
+            izinlerini dilediğiniz zaman açıp kapatabilirsiniz.
+          </p>
+        </article>
+
+        <article class="section-card">
+          <h2>Fotoğraflarım ve çizimlerim herhangi bir sunucuya yükleniyor mu?</h2>
+          <p>
+            Hayır. ArtLens AR tamamen cihaz içi çalışır; fotoğraflarınız, kamera görüntünüz ve
+            Çizimlerim günlüğünüz yalnızca kendi telefonunuzda saklanır.
+          </p>
+        </article>
+      </div>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="footer-links">
-      <a href="./index.html">Genel Bakış</a>
-      <a href="./privacy.html">Gizlilik Politikası &amp; KVKK</a>
-      <a href="./terms.html">Kullanım Koşulları &amp; Abonelik</a>
+      <a href="./index.html">
+        <span data-lang="en">Overview</span>
+        <span data-lang="tr">Genel Bakış</span>
+      </a>
+      <a href="./privacy.html">
+        <span data-lang="en">Privacy Policy &amp; KVKK</span>
+        <span data-lang="tr">Gizlilik Politikası &amp; KVKK</span>
+      </a>
+      <a href="./terms.html">
+        <span data-lang="en">Terms of Use &amp; Subscriptions</span>
+        <span data-lang="tr">Kullanım Koşulları &amp; Abonelik</span>
+      </a>
       <a href="mailto:madebycodelab@gmail.com">madebycodelab@gmail.com</a>
     </div>
-    <p>© 2026 ArtLens AR Geliştirici Ekibi. Tüm hakları saklıdır.</p>
+    <p data-lang="en">© 2026 ArtLens AR Developer Team. All rights reserved.</p>
+    <p data-lang="tr">© 2026 ArtLens AR Geliştirici Ekibi. Tüm hakları saklıdır.</p>
   </footer>
 </body>
 </html>

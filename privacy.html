@@ -1,11 +1,17 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html
+  lang="en"
+  data-lang="en"
+  data-title-en="Privacy Policy &amp; Data Protection Notice (KVKK) — ArtLens AR"
+  data-title-tr="Gizlilik Politikası &amp; KVKK Aydınlatma Metni — ArtLens AR"
+>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gizlilik Politikası &amp; KVKK Aydınlatma Metni — ArtLens AR</title>
-  <meta name="description" content="ArtLens AR Gizlilik Politikası ve 6698 sayılı KVKK Aydınlatma Metni. Fotoğraflarınız ve kamera görüntünüz cihazınızdan dışarı çıkmaz.">
+  <title>Privacy Policy &amp; Data Protection Notice (KVKK) — ArtLens AR</title>
+  <meta name="description" content="ArtLens AR Privacy Policy and Data Protection Notice (KVKK). Your photos, camera feed, and drawings never leave your device.">
   <link rel="stylesheet" href="./styles.css">
+  <script src="./lang.js"></script>
 </head>
 <body>
   <header class="site-header">
@@ -14,202 +20,409 @@
         <span class="brand-mark" aria-hidden="true">A</span>
         <span>ArtLens AR</span>
       </a>
-      <nav class="nav-links" aria-label="Ana gezinme">
-        <a href="./index.html">Genel Bakış</a>
-        <a href="./privacy.html" aria-current="page">Gizlilik &amp; KVKK</a>
-        <a href="./terms.html">Kullanım &amp; Abonelik</a>
-        <a href="./support.html">Destek</a>
-      </nav>
+      <div class="header-right">
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="./index.html">
+            <span data-lang="en">Overview</span>
+            <span data-lang="tr">Genel Bakış</span>
+          </a>
+          <a href="./privacy.html" aria-current="page">
+            <span data-lang="en">Privacy &amp; KVKK</span>
+            <span data-lang="tr">Gizlilik &amp; KVKK</span>
+          </a>
+          <a href="./terms.html">
+            <span data-lang="en">Terms &amp; Billing</span>
+            <span data-lang="tr">Kullanım &amp; Abonelik</span>
+          </a>
+          <a href="./support.html">
+            <span data-lang="en">Support</span>
+            <span data-lang="tr">Destek</span>
+          </a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="tr" aria-pressed="false">TR</button>
+        </div>
+      </div>
     </div>
   </header>
 
   <main class="container">
-    <section class="hero">
-      <span class="badge">Gizlilik Öncelikli • 6698 Sayılı KVKK</span>
-      <h1>Gizlilik Politikası &amp; KVKK Aydınlatma Metni</h1>
-      <p>
-        Fotoğraflarınız, kamera görüntünüz ve çizimleriniz cihazınızdan dışarı çıkmaz.
-        Reklam takibi, kullanıcı profili oluşturma veya harici fotoğraf sunucusu bulunmaz.
-      </p>
-      <div class="meta-row">
-        <span>Son güncelleme: <strong>11 Aralık 2026</strong></span>
-        <span>•</span>
-        <span>İletişim: <a href="mailto:madebycodelab@gmail.com">madebycodelab@gmail.com</a></span>
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <section class="hero">
+        <span class="badge">Privacy-First • Law No. 6698 (KVKK)</span>
+        <h1>Privacy Policy &amp; Data Protection Notice</h1>
+        <p>
+          Your photos, camera feed, and drawings never leave your device. There is no ad
+          tracking, no user profiling, and no external photo server.
+        </p>
+        <div class="meta-row">
+          <span>Last updated: <strong>December 11, 2026</strong></span>
+          <span>•</span>
+          <span>Contact: <a href="mailto:madebycodelab@gmail.com">madebycodelab@gmail.com</a></span>
+        </div>
+      </section>
+
+      <h2 class="divider-title" id="privacy">Part I — Privacy Policy</h2>
+      <div class="section-stack">
+        <article class="section-card">
+          <h2>1. Our Core Privacy Commitment</h2>
+          <p>
+            ArtLens AR is designed as a privacy-first application. You do not need to create
+            an account, share an email address, or build a personal profile to use the app.
+          </p>
+        </article>
+
+        <article class="section-card">
+          <h2>2. Data We Do Not Collect</h2>
+          <p>
+            We do not use third-party advertising networks, behavioral tracking SDKs,
+            user-profiling analytics tools, or cloud photo servers. The app even works
+            completely offline in airplane mode.
+          </p>
+        </article>
+
+        <article class="section-card">
+          <h2>3. Device Permissions &amp; Scope of Use</h2>
+          <ul>
+            <li>
+              <strong>Camera Permission:</strong> Required to project the transparent AR
+              drawing template onto real paper. The camera feed is processed exclusively
+              on your screen in real time.
+            </li>
+            <li>
+              <strong>Photo Library Permission:</strong> Used to convert your selected
+              photos into sketch outlines on-device and to save optional silent time-lapse
+              drawing videos or Before/After comparison cards to your gallery.
+            </li>
+            <li>
+              <strong>Local Printing (AirPrint / Android Print):</strong> When you print a
+              template to A4 paper, the app only uses your device's native printing service;
+              no content is sent to external servers.
+            </li>
+          </ul>
+        </article>
+
+        <article class="section-card">
+          <h2>4. Encrypted Local Storage &amp; Security</h2>
+          <p>
+            ArtLens Pro subscription verification records are stored in your operating
+            system's encrypted secure storage (iOS Keychain / Android Keystore), never in
+            plain-text files.
+          </p>
+          <p>
+            Payments are governed by Apple App Store and Google Play privacy policies.
+            During subscription verification, only the store transaction identifier
+            (transactionId / purchaseToken) is validated with Apple and Google verification
+            services; no personal identity or payment card data is processed.
+          </p>
+        </article>
+
+        <article class="section-card">
+          <h2>5. Children's Privacy</h2>
+          <p>
+            Because ArtLens AR does not collect personal data or account information from any
+            user, it does not store or share personal data of users under 13 (or 18 in Turkey).
+            In-app purchases are subject to the parent or account holder's App Store or Google
+            Play authentication.
+          </p>
+        </article>
+
+        <article class="section-card">
+          <h2>6. Policy Updates &amp; Contact</h2>
+          <p>
+            Updates to this Privacy Policy are published in the in-app Legal section and on
+            this page with the updated date. For any questions, contact us at
+            <a href="mailto:madebycodelab@gmail.com">madebycodelab@gmail.com</a>.
+          </p>
+        </article>
       </div>
-    </section>
 
-    <h2 class="divider-title" id="privacy">Bölüm I — Gizlilik Politikası</h2>
-    <div class="section-stack">
-      <article class="section-card">
-        <h2>1. Temel Gizlilik Taahhüdümüz</h2>
-        <p>
-          ArtLens AR gizlilik öncelikli (privacy-first) olarak tasarlanmıştır. Uygulamayı
-          kullanmak için hesap açmanız, e-posta paylaşmanız veya kişisel profil oluşturmanız
-          gerekmez.
-        </p>
-      </article>
+      <h2 class="divider-title" id="kvkk">Part II — Data Protection Notice (Turkish Law No. 6698 KVKK)</h2>
+      <div class="section-stack">
+        <article class="section-card">
+          <h2>1. Data Controller</h2>
+          <p>
+            Pursuant to Turkish Personal Data Protection Law No. 6698 ("KVKK"), the ArtLens
+            AR Developer Team acts as data controller for the ArtLens AR mobile application.
+            You may contact us regarding your requests at
+            <a href="mailto:madebycodelab@gmail.com">madebycodelab@gmail.com</a>.
+          </p>
+        </article>
 
-      <article class="section-card">
-        <h2>2. Hangi Verileri Toplamıyoruz?</h2>
-        <p>
-          Üçüncü parti reklam ağları, davranışsal izleme (tracking) SDK'ları, kullanıcı
-          profili oluşturan analitik araçları veya bulut fotoğraf sunucuları kullanmıyoruz.
-          Uygulama uçak modunda dahi çevrimdışı çalışır.
-        </p>
-      </article>
+        <article class="section-card">
+          <h2>2. Offline-First &amp; Account-Free Processing</h2>
+          <p>
+            ArtLens AR operates on an offline-first architecture requiring no sign-up or login.
+            Full name, national ID number, email, phone number, GPS location, IP logs, or
+            advertising identifiers (IDFA/AAID) are never collected or transferred to any
+            external user database.
+          </p>
+          <p>
+            Your favorite templates, collection folders, drawing journal, theme preference,
+            and onboarding state are stored solely in your own device's local storage
+            (SQLite / AsyncStorage).
+          </p>
+        </article>
 
-      <article class="section-card">
-        <h2>3. Cihaz İzinleri ve Kullanım Kapsamı</h2>
-        <ul>
-          <li>
-            <strong>Kamera İzni:</strong> AR çizim şablonunu gerçek kağıt üzerine yansıtmak
-            için gereklidir. Görüntü akışı yalnızca ekranınızda işlenir.
-          </li>
-          <li>
-            <strong>Fotoğraf Galerisi İzni:</strong> Kendi fotoğraflarınızı eskiz çizgisine
-            dönüştürmek ve isteğe bağlı kaydettiğiniz sessiz çizim videolarını veya Öncesi/Sonrası
-            kartlarını galerinize aktarmak için kullanılır.
-          </li>
-          <li>
-            <strong>Yerel Yazdırma (AirPrint / Android Print):</strong> Şablonları A4 kağıda
-            yazdırmak istediğinizde yalnızca cihazınızın yerel yazdırma servisini kullanır;
-            içerik dış sunuculara aktarılmaz.
-          </li>
-        </ul>
-      </article>
+        <article class="section-card">
+          <h2>3. Purpose of Camera &amp; Gallery Access</h2>
+          <p>
+            Camera access is processed transiently in device memory solely to render the
+            real-time AR drawing overlay on paper; it is never recorded or transmitted.
+          </p>
+          <p>
+            Gallery access is used exclusively to convert your chosen image into line art on
+            your device's GPU. Your images are never uploaded to any server.
+          </p>
+          <p>
+            When you start an optional silent time-lapse video recording, the video is saved
+            directly to your device gallery; unsaved temporary files are automatically purged
+            from the device cache.
+          </p>
+        </article>
 
-      <article class="section-card">
-        <h2>4. Şifreli Yerel Saklama ve Güvenlik</h2>
-        <p>
-          ArtLens Pro abonelik doğrulama kaydı düz metin dosyalarda değil, işletim sisteminin
-          şifreli güvenli alanında (iOS Keychain / Android Keystore) saklanır.
-        </p>
-        <p>
-          Ödeme işlemleri Apple App Store ve Google Play'in kendi gizlilik politikalarına tabidir.
-          Abonelik doğrulaması sırasında yalnızca mağaza işlem kimliği (transactionId / purchaseToken)
-          Apple ve Google doğrulama servisleriyle teyit edilir; kişisel kimlik veya kart verisi
-          işlenmez.
-        </p>
-      </article>
+        <article class="section-card">
+          <h2>4. In-App Purchases &amp; Third-Party Transfers</h2>
+          <p>
+            ArtLens Pro subscription payments are processed directly through Apple Inc.
+            (App Store / StoreKit) or Google LLC (Google Play Billing). Your credit card or
+            financial billing details are never seen or stored by the developer.
+          </p>
+        </article>
 
-      <article class="section-card">
-        <h2>5. Çocukların Gizliliği</h2>
-        <p>
-          ArtLens AR hiçbir kullanıcıdan kişisel veri veya hesap bilgisi toplamadığından 13 yaş
-          (ve Türkiye'de 18 yaş) altındaki kullanıcıların kişisel verilerini saklamaz veya üçüncü
-          taraflarla paylaşmaz. Uygulama içi satın almalar ebeveyn/hesap sahibinin App Store veya
-          Google Play kimlik doğrulamasına tabidir.
-        </p>
-      </article>
+        <article class="section-card">
+          <h2>5. Legal Bases &amp; Retention</h2>
+          <p>
+            On-device preferences and subscription entitlement records rely on KVKK Art.
+            5/2-c (performance of a contract) and Art. 5/2-f (legitimate interest); camera
+            and gallery permissions rely on your explicit consent granted through your
+            device's operating system.
+          </p>
+          <p>
+            Since all data is stored locally on your device, uninstalling the app permanently
+            deletes all local app data. You can revoke permissions at any time in your device
+            Settings.
+          </p>
+        </article>
 
-      <article class="section-card">
-        <h2>6. Politika Güncellemeleri ve İletişim</h2>
-        <p>
-          Gizlilik politikamızda yapılacak değişiklikler uygulama içi yasal belgeler bölümünde ve
-          bu sayfada güncel tarih ile yayınlanır. Sorularınız için
-          <a href="mailto:madebycodelab@gmail.com">madebycodelab@gmail.com</a> adresinden bize
-          ulaşabilirsiniz.
-        </p>
-      </article>
+        <article class="section-card">
+          <h2>6. Your Rights Under KVKK Article 11</h2>
+          <p>
+            Under Article 11 of KVKK, you have the right to learn whether your personal data
+            is processed, request information if processed, learn the purpose of processing,
+            know third parties to whom data is transferred, request correction or deletion,
+            and claim compensation for damages resulting from unlawful processing.
+          </p>
+          <p>
+            You may submit requests to
+            <a href="mailto:madebycodelab@gmail.com">madebycodelab@gmail.com</a>. Requests
+            are concluded free of charge within 30 days at the latest.
+          </p>
+        </article>
+      </div>
     </div>
 
-    <h2 class="divider-title" id="kvkk">Bölüm II — 6698 Sayılı KVKK Aydınlatma Metni</h2>
-    <div class="section-stack">
-      <article class="section-card">
-        <h2>1. Veri Sorumlusu</h2>
+    <!-- TURKISH -->
+    <div data-lang="tr">
+      <section class="hero">
+        <span class="badge">Gizlilik Öncelikli • 6698 Sayılı KVKK</span>
+        <h1>Gizlilik Politikası &amp; KVKK Aydınlatma Metni</h1>
         <p>
-          6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") uyarınca, ArtLens AR mobil
-          uygulaması kapsamında veri sorumlusu sıfatıyla ArtLens AR Geliştirici Ekibi hareket
-          etmektedir. Talepleriniz için
-          <a href="mailto:madebycodelab@gmail.com">madebycodelab@gmail.com</a> adresi üzerinden
-          bizimle iletişime geçebilirsiniz.
+          Fotoğraflarınız, kamera görüntünüz ve çizimleriniz cihazınızdan dışarı çıkmaz.
+          Reklam takibi, kullanıcı profili oluşturma veya harici fotoğraf sunucusu bulunmaz.
         </p>
-      </article>
+        <div class="meta-row">
+          <span>Son güncelleme: <strong>11 Aralık 2026</strong></span>
+          <span>•</span>
+          <span>İletişim: <a href="mailto:madebycodelab@gmail.com">madebycodelab@gmail.com</a></span>
+        </div>
+      </section>
 
-      <article class="section-card">
-        <h2>2. Sunucusuz (Offline-First) ve Hesapsız İşleme İlkesi</h2>
-        <p>
-          ArtLens AR, kayıt veya giriş (login/sign-up) gerektirmeyen, cihaz içi (offline-first)
-          mimari ile çalışır. Ad-soyad, T.C. kimlik numarası, e-posta, telefon numarası, konum
-          (GPS), IP kaydı veya reklam kimliği (IDFA/AAID) toplanmaz ve geliştiriciye ait hiçbir
-          harici kullanıcı veritabanına aktarılmaz.
-        </p>
-        <p>
-          Uygulama içinde oluşturduğunuz favori şablon listesi, koleksiyon klasörleri, çizim
-          günlüğü, tema tercihi ve ilk kurulum bilgisi yalnızca kendi cihazınızın yerel belleğinde
-          (SQLite / AsyncStorage) tutulur.
-        </p>
-      </article>
+      <h2 class="divider-title" id="privacy-tr">Bölüm I — Gizlilik Politikası</h2>
+      <div class="section-stack">
+        <article class="section-card">
+          <h2>1. Temel Gizlilik Taahhüdümüz</h2>
+          <p>
+            ArtLens AR gizlilik öncelikli (privacy-first) olarak tasarlanmıştır. Uygulamayı
+            kullanmak için hesap açmanız, e-posta paylaşmanız veya kişisel profil oluşturmanız
+            gerekmez.
+          </p>
+        </article>
 
-      <article class="section-card">
-        <h2>3. Kamera ve Galeri Erişimlerinin İşlenme Amacı</h2>
-        <p>
-          Kamera erişimi yalnızca gerçek zamanlı Artırılmış Gerçeklik (AR) çizim katmanını kağıt
-          üzerine yansıtmak amacıyla anlık olarak cihaz belleğinde işlenir; kaydedilmez ve dışarı
-          aktarılmaz.
-        </p>
-        <p>
-          Galeri (fotoğraf seçme) erişimi, seçtiğiniz görselin yalnızca cihazınızın grafik işlemcisi
-          (GPU) üzerinde çizgi taslağına dönüştürülmesi için kullanılır. Görselleriniz hiçbir
-          sunucuya yüklenmez.
-        </p>
-        <p>
-          İsteğe bağlı sessiz çizim videosu (time-lapse) kaydı başlattığınızda video doğrudan kendi
-          cihaz galerinizde saklanır; kaydedilmeyen geçici dosyalar cihaz önbelleğinden otomatik
-          silinir.
-        </p>
-      </article>
+        <article class="section-card">
+          <h2>2. Hangi Verileri Toplamıyoruz?</h2>
+          <p>
+            Üçüncü parti reklam ağları, davranışsal izleme (tracking) SDK'ları, kullanıcı
+            profili oluşturan analitik araçları veya bulut fotoğraf sunucuları kullanmıyoruz.
+            Uygulama uçak modunda dahi çevrimdışı çalışır.
+          </p>
+        </article>
 
-      <article class="section-card">
-        <h2>4. Uygulama İçi Satın Alma ve Üçüncü Taraf Aktarımı</h2>
-        <p>
-          ArtLens Pro abonelik ödemeleri doğrudan Apple Inc. (App Store / StoreKit) veya Google LLC
-          (Google Play Billing) altyapısı üzerinden gerçekleştirilir. Kredi kartı veya finansal
-          ödeme bilgileriniz geliştirici tarafından görülmez ve saklanmaz.
-        </p>
-      </article>
+        <article class="section-card">
+          <h2>3. Cihaz İzinleri ve Kullanım Kapsamı</h2>
+          <ul>
+            <li>
+              <strong>Kamera İzni:</strong> AR çizim şablonunu gerçek kağıt üzerine yansıtmak
+              için gereklidir. Görüntü akışı yalnızca ekranınızda işlenir.
+            </li>
+            <li>
+              <strong>Fotoğraf Galerisi İzni:</strong> Kendi fotoğraflarınızı eskiz çizgisine
+              dönüştürmek ve isteğe bağlı kaydettiğiniz sessiz çizim videolarını veya Öncesi/Sonrası
+              kartlarını galerinize aktarmak için kullanılır.
+            </li>
+            <li>
+              <strong>Yerel Yazdırma (AirPrint / Android Print):</strong> Şablonları A4 kağıda
+              yazdırmak istediğinizde yalnızca cihazınızın yerel yazdırma servisini kullanır;
+              içerik dış sunuculara aktarılmaz.
+            </li>
+          </ul>
+        </article>
 
-      <article class="section-card">
-        <h2>5. Hukuki Sebepler ve Saklama Süresi</h2>
-        <p>
-          Cihaz içi tercih ve abonelik yetki kayıtları KVKK m. 5/2-c (sözleşmenin kurulması ve
-          ifası) ve m. 5/2-f (meşru menfaat) hukuki sebeplerine; kamera ve galeri erişimleri ise
-          cihaz işletim sistemi üzerinden verdiğiniz açık rızaya dayanır.
-        </p>
-        <p>
-          Veriler yalnızca cihazınızda tutulduğundan, uygulamayı cihazınızdan sildiğinizde tüm yerel
-          uygulama verileri kalıcı olarak ortadan kalkar. İzinleri dilediğiniz zaman cihaz Ayarları
-          üzerinden geri alabilirsiniz.
-        </p>
-      </article>
+        <article class="section-card">
+          <h2>4. Şifreli Yerel Saklama ve Güvenlik</h2>
+          <p>
+            ArtLens Pro abonelik doğrulama kaydı düz metin dosyalarda değil, işletim sisteminin
+            şifreli güvenli alanında (iOS Keychain / Android Keystore) saklanır.
+          </p>
+          <p>
+            Ödeme işlemleri Apple App Store ve Google Play'in kendi gizlilik politikalarına tabidir.
+            Abonelik doğrulaması sırasında yalnızca mağaza işlem kimliği (transactionId / purchaseToken)
+            Apple ve Google doğrulama servisleriyle teyit edilir; kişisel kimlik veya kart verisi
+            işlenmez.
+          </p>
+        </article>
 
-      <article class="section-card">
-        <h2>6. KVKK Madde 11 Kapsamındaki Haklarınız</h2>
-        <p>
-          KVKK'nın 11. maddesi uyarınca; kişisel verilerinizin işlenip işlenmediğini öğrenme,
-          işlenmişse bilgi talep etme, işlenme amacını öğrenme, yurt içi/yurt dışı aktarım yapılan
-          üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini ve silinmesini isteme,
-          kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde giderilmesini talep etme haklarına
-          sahipsiniz.
-        </p>
-        <p>
-          Haklarınıza ilişkin başvurularınızı "Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında
-          Tebliğ" uyarınca <a href="mailto:madebycodelab@gmail.com">madebycodelab@gmail.com</a>
-          adresine iletebilirsiniz. Başvurularınız en geç 30 gün içinde ücretsiz olarak
-          sonuçlandırılır.
-        </p>
-      </article>
+        <article class="section-card">
+          <h2>5. Çocukların Gizliliği</h2>
+          <p>
+            ArtLens AR hiçbir kullanıcıdan kişisel veri veya hesap bilgisi toplamadığından 13 yaş
+            (ve Türkiye'de 18 yaş) altındaki kullanıcıların kişisel verilerini saklamaz veya üçüncü
+            taraflarla paylaşmaz. Uygulama içi satın almalar ebeveyn/hesap sahibinin App Store veya
+            Google Play kimlik doğrulamasına tabidir.
+          </p>
+        </article>
+
+        <article class="section-card">
+          <h2>6. Politika Güncellemeleri ve İletişim</h2>
+          <p>
+            Gizlilik politikamızda yapılacak değişiklikler uygulama içi yasal belgeler bölümünde ve
+            bu sayfada güncel tarih ile yayınlanır. Sorularınız için
+            <a href="mailto:madebycodelab@gmail.com">madebycodelab@gmail.com</a> adresinden bize
+            ulaşabilirsiniz.
+          </p>
+        </article>
+      </div>
+
+      <h2 class="divider-title" id="kvkk-tr">Bölüm II — 6698 Sayılı KVKK Aydınlatma Metni</h2>
+      <div class="section-stack">
+        <article class="section-card">
+          <h2>1. Veri Sorumlusu</h2>
+          <p>
+            6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") uyarınca, ArtLens AR mobil
+            uygulaması kapsamında veri sorumlusu sıfatıyla ArtLens AR Geliştirici Ekibi hareket
+            etmektedir. Talepleriniz için
+            <a href="mailto:madebycodelab@gmail.com">madebycodelab@gmail.com</a> adresi üzerinden
+            bizimle iletişime geçebilirsiniz.
+          </p>
+        </article>
+
+        <article class="section-card">
+          <h2>2. Sunucusuz (Offline-First) ve Hesapsız İşleme İlkesi</h2>
+          <p>
+            ArtLens AR, kayıt veya giriş (login/sign-up) gerektirmeyen, cihaz içi (offline-first)
+            mimari ile çalışır. Ad-soyad, T.C. kimlik numarası, e-posta, telefon numarası, konum
+            (GPS), IP kaydı veya reklam kimliği (IDFA/AAID) toplanmaz ve geliştiriciye ait hiçbir
+            harici kullanıcı veritabanına aktarılmaz.
+          </p>
+          <p>
+            Uygulama içinde oluşturduğunuz favori şablon listesi, koleksiyon klasörleri, çizim
+            günlüğü, tema tercihi ve ilk kurulum bilgisi yalnızca kendi cihazınızın yerel belleğinde
+            (SQLite / AsyncStorage) tutulur.
+          </p>
+        </article>
+
+        <article class="section-card">
+          <h2>3. Kamera ve Galeri Erişimlerinin İşlenme Amacı</h2>
+          <p>
+            Kamera erişimi yalnızca gerçek zamanlı Artırılmış Gerçeklik (AR) çizim katmanını kağıt
+            üzerine yansıtmak amacıyla anlık olarak cihaz belleğinde işlenir; kaydedilmez ve dışarı
+            aktarılmaz.
+          </p>
+          <p>
+            Galeri (fotoğraf seçme) erişimi, seçtiğiniz görselin yalnızca cihazınızın grafik işlemcisi
+            (GPU) üzerinde çizgi taslağına dönüştürülmesi için kullanılır. Görselleriniz hiçbir
+            sunucuya yüklenmez.
+          </p>
+          <p>
+            İsteğe bağlı sessiz çizim videosu (time-lapse) kaydı başlattığınızda video doğrudan kendi
+            cihaz galerinizde saklanır; kaydedilmeyen geçici dosyalar cihaz önbelleğinden otomatik
+            silinir.
+          </p>
+        </article>
+
+        <article class="section-card">
+          <h2>4. Uygulama İçi Satın Alma ve Üçüncü Taraf Aktarımı</h2>
+          <p>
+            ArtLens Pro abonelik ödemeleri doğrudan Apple Inc. (App Store / StoreKit) veya Google LLC
+            (Google Play Billing) altyapısı üzerinden gerçekleştirilir. Kredi kartı veya finansal
+            ödeme bilgileriniz geliştirici tarafından görülmez ve saklanmaz.
+          </p>
+        </article>
+
+        <article class="section-card">
+          <h2>5. Hukuki Sebepler ve Saklama Süresi</h2>
+          <p>
+            Cihaz içi tercih ve abonelik yetki kayıtları KVKK m. 5/2-c (sözleşmenin kurulması ve
+            ifası) ve m. 5/2-f (meşru menfaat) hukuki sebeplerine; kamera ve galeri erişimleri ise
+            cihaz işletim sistemi üzerinden verdiğiniz açık rızaya dayanır.
+          </p>
+          <p>
+            Veriler yalnızca cihazınızda tutulduğundan, uygulamayı cihazınızdan sildiğinizde tüm yerel
+            uygulama verileri kalıcı olarak ortadan kalkar. İzinleri dilediğiniz zaman cihaz Ayarları
+            üzerinden geri alabilirsiniz.
+          </p>
+        </article>
+
+        <article class="section-card">
+          <h2>6. KVKK Madde 11 Kapsamındaki Haklarınız</h2>
+          <p>
+            KVKK'nın 11. maddesi uyarınca; kişisel verilerinizin işlenip işlenmediğini öğrenme,
+            işlenmişse bilgi talep etme, işlenme amacını öğrenme, yurt içi/yurt dışı aktarım yapılan
+            üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini ve silinmesini isteme,
+            kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde giderilmesini talep etme haklarına
+            sahipsiniz.
+          </p>
+          <p>
+            Haklarınıza ilişkin başvurularınızı "Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında
+            Tebliğ" uyarınca <a href="mailto:madebycodelab@gmail.com">madebycodelab@gmail.com</a>
+            adresine iletebilirsiniz. Başvurularınız en geç 30 gün içinde ücretsiz olarak
+            sonuçlandırılır.
+          </p>
+        </article>
+      </div>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="footer-links">
-      <a href="./index.html">Genel Bakış</a>
-      <a href="./terms.html">Kullanım Koşulları &amp; Abonelik</a>
-      <a href="./support.html">Destek &amp; İletişim</a>
+      <a href="./index.html">
+        <span data-lang="en">Overview</span>
+        <span data-lang="tr">Genel Bakış</span>
+      </a>
+      <a href="./terms.html">
+        <span data-lang="en">Terms of Use &amp; Subscriptions</span>
+        <span data-lang="tr">Kullanım Koşulları &amp; Abonelik</span>
+      </a>
+      <a href="./support.html">
+        <span data-lang="en">Support &amp; Contact</span>
+        <span data-lang="tr">Destek &amp; İletişim</span>
+      </a>
       <a href="mailto:madebycodelab@gmail.com">madebycodelab@gmail.com</a>
     </div>
-    <p>© 2026 ArtLens AR Geliştirici Ekibi. Tüm hakları saklıdır.</p>
+    <p data-lang="en">© 2026 ArtLens AR Developer Team. All rights reserved.</p>
+    <p data-lang="tr">© 2026 ArtLens AR Geliştirici Ekibi. Tüm hakları saklıdır.</p>
   </footer>
 </body>
 </html>
